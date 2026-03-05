@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <section class="bg-black ">
+      <div class=" w-[800px] h-[700px] m-auto grid items-center">
+        <div
+          class=" mx-auto border-[1px shadow-violet-400] w-[350px] h-[550px] rounded-[20px] bg-[#26323dc2]"
+        >
+          <h3 class="text-center text-[24px] mt-[20px] text-[#fff]">Your Logo</h3>
+          <form class="grid justify-center mt-[25px]">
+            <h3 class="text-[24px] text-[#fff]">Login</h3>
+            <label
+              for="email"
+              class="text-[13px] text-[#fff] mt-[24px] mb-[8px]"
+              >Email</label
+            >
+            <input
+              id="email"
+              type="email"
+              placeholder="username@gmail.com"
+              class="bg-white rounded-[5px] h-[32px]"
+            />
+            <label
+              for="password"
+              class="text-[13px] text-[#fff] mt-[16px] mb-[8px]"
+              >Password</label
+            >
+            <input
+              id="password"
+              type="password"
+              placeholder="Password"
+              class="bg-white rounded-[5px] w-[250px] h-[32px]"
+            />
+            <p>
+              <a href="#!" class="text-[13px] text-[#fff] mt-[10px]"
+                >Forgot Password?</a
+              >
+            </p>
+            <button type="reset"
+              class="h-[40px] bg-[#0064c1] hover:bg-[#003465] duration-[.3s] w-[250px] rounded-[5px] text-[#fff] mb-[24px] mt-[16px]"
+            >
+              Sign in
+            </button>
+            <p class="text-[13px] text-center text-[#fff] mb-[24px]">
+              or continue with
+            </p>
+          </form>
+
+          <div class="grid grid-cols-3 ml-[30px]">
+            <a href="https://www.google.com/?hl=TR"><img src="./img/Frame 2253.png" alt="" /></a>
+            <a href="https://github.blog/"><img src="./img/Frame 2252.png" alt="" /></a>
+            <a href="https://developers.facebook.com/"><img src="./img/Frame 2251.png" alt="" /></a>
+          </div>
+       <p class="text-[13px] text-[#fff] text-center mt-[24px]"> Don’t have an account yet? Register for free</p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
