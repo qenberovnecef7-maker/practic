@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+img{
+    width: 100%;
+    object-fit: cover;
+}
+img{
+     transition: all 1s;
+}
+
+
+.box{
+    width: 300px;
+    height: 350px;
+    display: flex;
+    border: 1px solid;
+    border-radius: 20px;
+    overflow: hidden;
+    transition-property: box-shadow ;
+    transition-duration:1s ;
+   
+    &:hover{
+        box-shadow: 5px 5px 5px  limegreen ,10px 10px 10px  blue, 15px 15px 15px  red;
+       img{
+            transform: translateX(-300px);
+             transition: all 1s;
+
+        }  
+        .img1{
+            scale: 0.5;
+        }
+    }
+       
+       
+        
+        
+    }
